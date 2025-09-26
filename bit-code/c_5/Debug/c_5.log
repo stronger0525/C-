@@ -1,0 +1,3 @@
+﻿  shuzu.c
+D:\code\bit-code\c_5\shuzu.c(84): warning C4715: “is_prime”: 不是所有的控件路径都返回值
+  c_5.vcxproj -> D:\code\bit-code\c_5\Debug\c_5.exe
